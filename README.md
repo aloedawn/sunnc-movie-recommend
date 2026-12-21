@@ -76,3 +76,8 @@ python query.py
 여기에 검색하고자 하는 영화 제목을 입력하고 Enter를 누르면, TMDb와 KOFIC에서 수집된 통합 정보가 터미널에 출력됩니다. 프로그램을 종료하려면 `q`를 입력하세요.
 
 -----
+
+## License
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
+See [LICENSE-SCOPE.md](LICENSE-SCOPE.md) for third-party and upstream exclusions.
